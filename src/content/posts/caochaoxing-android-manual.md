@@ -64,7 +64,7 @@ Caochaoxing 是一个非官方的学习通客户端，与超星、学校及上�
 
 **注意：**账号信息只保存在本机，使用 Android Keystore 的 AES-256-GCM 加密存储，不要把导出的含账号备份文件发给别人。
 
-![图 2-1　设置页：当前账号、所属单位（FID）与「账号管理与分组」（账号信息已打码）](/assets/images/caochaoxing/03-settings-account.jpg)
+<p align="center"><img src="/assets/images/caochaoxing/03-settings-account.jpg" alt="图 2-1　设置页：当前账号、所属单位（FID）与「账号管理与分组」（账号信息已打码）" width="360" /></p>
 
 *图 2-1　设置页：当前账号、所属单位（FID）与「账号管理与分组」（账号信息已打码）*
 
@@ -78,7 +78,7 @@ Caochaoxing 是一个非官方的学习通客户端，与超星、学校及上�
 
 - **课程详情：**点进一门课程后有「签到」「看课」「作业/考试」三个分栏，三个分栏互相独立、互不干扰。
 
-![图 3-1　我的课程：顶部「作业待办」汇总与课程列表（局部，教师姓名已打码）](/assets/images/caochaoxing/02-my-courses.jpg)
+<p align="center"><img src="/assets/images/caochaoxing/02-my-courses.jpg" alt="图 3-1　我的课程：顶部「作业待办」汇总与课程列表（局部，教师姓名已打码）" width="360" /></p>
 
 *图 3-1　我的课程：顶部「作业待办」汇总与课程列表（局部，教师姓名已打码）*
 
@@ -120,7 +120,7 @@ Caochaoxing 是一个非官方的学习通客户端，与超星、学校及上�
 
 **注意：**客户端回执没有与真实课堂后台考勤记录核对过。重要的考勤场合，建议事后在官方渠道再确认一次记录。
 
-![图 4-1　课程详情「签到」分栏：二维码签到活动列表（局部，教师与班级信息已打码）](/assets/images/caochaoxing/08-course-signin.jpg)
+<p align="center"><img src="/assets/images/caochaoxing/08-course-signin.jpg" alt="图 4-1　课程详情「签到」分栏：二维码签到活动列表（局部，教师与班级信息已打码）" width="360" /></p>
 
 *图 4-1　课程详情「签到」分栏：二维码签到活动列表（局部，教师与班级信息已打码）*
 
@@ -168,11 +168,11 @@ Caochaoxing 是一个非官方的学习通客户端，与超星、学校及上�
 
 **注意：**离开看课页面或把应用切到后台，当前任务可能会暂停；回来后在进度面板确认状态，必要时重新开始。
 
-![图 6-1　「看课」分栏：任务路数与开始任务](/assets/images/caochaoxing/09-course-watch-setup.jpg)
+<p align="center"><img src="/assets/images/caochaoxing/09-course-watch-setup.jpg" alt="图 6-1　「看课」分栏：任务路数与开始任务" width="360" /></p>
 
 *图 6-1　「看课」分栏：任务路数与开始任务*
 
-![图 6-2　看课进行中：多路任务进度（局部）](/assets/images/caochaoxing/01-watch-running.jpg)
+<p align="center"><img src="/assets/images/caochaoxing/01-watch-running.jpg" alt="图 6-2　看课进行中：多路任务进度（局部）" width="360" /></p>
 
 *图 6-2　看课进行中：多路任务进度（局部）*
 
@@ -190,7 +190,7 @@ Caochaoxing 是一个非官方的学习通客户端，与超星、学校及上�
 
 - **刷新：**支持下拉刷新和顶栏刷新按钮；加载失败时会保留上次结果并提示，不会把已有数据清空。
 
-![图 7-1　课程详情「作业/考试」分栏：完成情况汇总与作业列表（局部）](/assets/images/caochaoxing/10-course-homework.jpg)
+<p align="center"><img src="/assets/images/caochaoxing/10-course-homework.jpg" alt="图 7-1　课程详情「作业/考试」分栏：完成情况汇总与作业列表（局部）" width="360" /></p>
 
 *图 7-1　课程详情「作业/考试」分栏：完成情况汇总与作业列表（局部）*
 
@@ -202,7 +202,7 @@ Caochaoxing 是一个非官方的学习通客户端，与超星、学校及上�
 
 - **直达分栏：**点课程名或待办条目可直达该课程的「作业/考试」分栏。
 
-![图 7-2　作业待办：按科目分组的待处理清单（局部）](/assets/images/caochaoxing/05-homework-todo.jpg)
+<p align="center"><img src="/assets/images/caochaoxing/05-homework-todo.jpg" alt="图 7-2　作业待办：按科目分组的待处理清单（局部）" width="360" /></p>
 
 *图 7-2　作业待办：按科目分组的待处理清单（局部）*
 
@@ -236,7 +236,7 @@ Caochaoxing 是一个非官方的学习通客户端，与超星、学校及上�
 
 - **选不到模型时：**点「选择模型」后如果没有获取到模型，先检查接口地址和 Key 是否填对、是否已保存，再重试。
 
-![图 8-1　设置页「AI 设置」：接口地址、API Key 与模型（API Key 已打码）](/assets/images/caochaoxing/11-ai-settings.jpg)
+<p align="center"><img src="/assets/images/caochaoxing/11-ai-settings.jpg" alt="图 8-1　设置页「AI 设置」：接口地址、API Key 与模型（API Key 已打码）" width="360" /></p>
 
 *图 8-1　设置页「AI 设置」：接口地址、API Key 与模型（API Key 已打码）*
 
@@ -262,11 +262,11 @@ Caochaoxing 是一个非官方的学习通客户端，与超星、学校及上�
 
 - **先检查再提交：**AI 答案不保证正确，尤其是计算题、论述题和带图题目，提交前务必自己复核。
 
-![图 8-2　做题页 PC 模式：一次展示全部题目（局部）](/assets/images/caochaoxing/06-exam-pc-mode.jpg)
+<p align="center"><img src="/assets/images/caochaoxing/06-exam-pc-mode.jpg" alt="图 8-2　做题页 PC 模式：一次展示全部题目（局部）" width="360" /></p>
 
 *图 8-2　做题页 PC 模式：一次展示全部题目（局部）*
 
-![图 8-3　AI 作答面板：识别题目、生成答案与回填全部（局部）](/assets/images/caochaoxing/07-ai-answer-panel.jpg)
+<p align="center"><img src="/assets/images/caochaoxing/07-ai-answer-panel.jpg" alt="图 8-3　AI 作答面板：识别题目、生成答案与回填全部（局部）" width="360" /></p>
 
 *图 8-3　AI 作答面板：识别题目、生成答案与回填全部（局部）*
 
@@ -286,7 +286,7 @@ Caochaoxing 是一个非官方的学习通客户端，与超星、学校及上�
 
 **注意：**即使是「不含账号」的备份，也可能包含课程名称、历史记录和地点信息。含账号的备份是明文凭据文件，不要上传到任何公开位置，也不要发给别人。
 
-![图 10-1　设置页：地点管理、签到历史与备份导出 / 导入](/assets/images/caochaoxing/04-settings-backup.jpg)
+<p align="center"><img src="/assets/images/caochaoxing/04-settings-backup.jpg" alt="图 10-1　设置页：地点管理、签到历史与备份导出 / 导入" width="360" /></p>
 
 *图 10-1　设置页：地点管理、签到历史与备份导出 / 导入*
 
